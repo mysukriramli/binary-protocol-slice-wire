@@ -1,5 +1,5 @@
 # Binary Protocol Slice Wire
-> Last Sync: 2026-12-08T16:58:06.818739+00:00 UTC
+> Last Sync: 2026-12-09T19:11:40.723643+00:00 UTC
 > Optimization: Deterministic byte/bit offset slices and discriminant mappings for binary network protocols.
 > Slashes 20,000 to 200,000 tokens of RFC manuals to compact 300-token field slices.
 
