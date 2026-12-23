@@ -2,5 +2,5 @@
   "generator": "binary-protocol-slice-wire",
   "runtime": "python-3.11",
   "ir_format": "offset-mask-discriminant-v1",
-  "generated_at_utc": "2026-12-22T12:51:46.509228+00:00"
+  "generated_at_utc": "2026-12-23T12:31:23.189570+00:00"
 }
