@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-26",
-  "updated_at_utc": "2026-12-26T11:49:06.528496+00:00",
+  "date": "2026-12-27",
+  "updated_at_utc": "2026-12-27T11:56:16.715993+00:00",
   "schema_deltas": [
     {
-      "commit_id": 221,
-      "timestamp_utc": "2026-12-26T11:49:06.528496+00:00",
+      "commit_id": 225,
+      "timestamp_utc": "2026-12-27T11:56:16.715993+00:00",
       "operation": "REGISTER_SLICE",
       "protocol_name": "dns",
       "field_count": 6
     },
     {
-      "commit_id": 222,
-      "timestamp_utc": "2026-12-26T11:49:06.528496+00:00",
+      "commit_id": 226,
+      "timestamp_utc": "2026-12-27T11:56:16.715993+00:00",
       "operation": "REGISTER_SLICE",
       "protocol_name": "mqtt",
       "field_count": 3
     },
     {
-      "commit_id": 223,
-      "timestamp_utc": "2026-12-26T11:49:06.528496+00:00",
+      "commit_id": 227,
+      "timestamp_utc": "2026-12-27T11:56:16.715993+00:00",
       "operation": "REGISTER_SLICE",
       "protocol_name": "tls_record",
       "field_count": 3
     },
     {
-      "commit_id": 224,
-      "timestamp_utc": "2026-12-26T11:49:06.528496+00:00",
+      "commit_id": 228,
+      "timestamp_utc": "2026-12-27T11:56:16.715993+00:00",
       "operation": "REGISTER_SLICE",
       "protocol_name": "dhcp",
       "field_count": 3
